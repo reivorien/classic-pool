@@ -1,0 +1,36 @@
+# Dependencies and build output. The root index.html (a copy of the build) and
+# screenshots/*.jpg are tracked on purpose.
+node_modules/
+dist/
+
+# Reference images are private working material and are never committed.
+refs/
+
+# Visual-check output and render scratch
+.world-check/
+.shots/
+frames/
+render-tmp/
+
+# Video and audio, finished or in chunks
+classic-pool-showcase.mp4
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.m4s
+*.y4m
+*.rgba
+*.wav
+
+# Temporary image dumps at the repository root
+/*.png
+/*.jpg
+/*.jpeg
+
+# OS, local tool settings, secrets and logs
+.DS_Store
+.claude/
+.env
+.env.*
+*.log
